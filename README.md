@@ -116,18 +116,41 @@ Lab9Web/
 
 
 ### 4. Pengujian Routing & Halaman 404 (Latihan 3)
-<!-- Paste screenshot rute valid dan halaman error 404 di bawah baris ini -->
+
+[Tautan Screenshot Rute Dashboard]
+<img width="1917" height="1017" alt="Screenshot 2026-11-29 132533" src="https://github.com/user-attachments/assets/06159e52-56e9-422e-8de3-0e37fb520ca8" />
+
+[Tautan Screenshot Rute Data User]
+<img width="1917" height="1012" alt="Screenshot 2026-11-29 132623" src="https://github.com/user-attachments/assets/0f404c26-7515-458b-9c25-5c48faa5d21d" />
+
+[Tautan Screenshot Rute Tambah User]
+<img width="1917" height="1020" alt="Screenshot 2026-11-29 132636" src="https://github.com/user-attachments/assets/3f54aaeb-700a-4cad-9fde-49fbbb45f672" />
+
+[Tautan Screenshot Rute Profil]
+<img width="1917" height="1016" alt="Screenshot 2026-11-29 132644" src="https://github.com/user-attachments/assets/fb6b7643-14e4-439f-b031-40f9595781d7" />
+
+[Tautan Screenshot Rute Kontak]
+<img width="1917" height="1018" alt="Screenshot 2026-11-29 132650" src="https://github.com/user-attachments/assets/eac160df-4068-440c-a486-bc97cfd13adc" />
+
+[Tautan Screenshot Pengujian Rute Tidak Terdaftar - 404]
+<img width="1907" height="1020" alt="Screenshot 2026-11-29 133934" src="https://github.com/user-attachments/assets/75d8db64-cea3-430c-ae94-251f578755c8" />
+
 
 
 ### 5. Hasil Pengujian CRUD Modular (Latihan 4)
 **a. Halaman Tampil Data (Read)**
-<!-- Paste screenshot list data di bawah baris ini -->
+<!-- Paste screenshot list data di bawah baris ini --
+<img width="1902" height="1043" alt="Screenshot 2026-11-29 135428" src="https://github.com/user-attachments/assets/2c3c2853-a5ca-4d1f-a4fc-cf210493afed" />
 
 **b. Halaman Tambah Data (Create)**
 <!-- Paste screenshot form tambah data di bawah baris ini -->
+<img width="1917" height="1078" alt="Screenshot 2026-11-29 135703" src="https://github.com/user-attachments/assets/1010470a-c68b-44a1-b4c5-67251c705f28" />
 
 **c. Halaman Ubah Data (Update)**
 <!-- Paste screenshot form edit data di bawah baris ini -->
+<img width="1917" height="1076" alt="Screenshot 2026-11-29 135907" src="https://github.com/user-attachments/assets/a40358be-ddba-4180-b4b4-a96b5a891cda" />
 
 **d. Hasil Hapus Data (Delete)**
 <!-- Paste screenshot setelah data dihapus di bawah baris ini -->
+<img width="1917" height="1072" alt="Screenshot 2026-11-29 161948" src="https://github.com/user-attachments/assets/4fa785b7-f299-40b9-8ff0-cc939a91a8c0" />
+
