@@ -89,20 +89,30 @@ Lab9Web/
 
 
 ### 2. Pengujian Template Multi-Halaman (Latihan 1)
-[Tautan Screenshot Halaman Home]
+
 <!-- Tautan Screenshot Halaman Home -->
 <img width="1912" height="1015" alt="Screenshot 2026-11-29 160223" src="https://github.com/user-attachments/assets/9113ec48-37de-4ae1-a0f5-a762363f18bc" />
 [Tautan Screenshot Halaman Profil]
+
 <!-- Tautan Screenshot Halaman Profil -->
 <img width="1917" height="1078" alt="Screenshot 2026-11-29 160122" src="https://github.com/user-attachments/assets/ef42c729-cf54-4f53-931e-6877522df61e" />
 [Tautan Screenshot Halaman Kontak]
+
 <!-- Tautan Screenshot Halaman Kontak -->
 <img width="1891" height="988" alt="Screenshot 2026-11-29 142045" src="https://github.com/user-attachments/assets/f7573acf-fa67-4258-aeff-8cd79510badc" />
 
 
 
 ### 3. Pengujian Function Helper (Latihan 2)
-<!-- Tautan Screenshot Halaman Home -->
+
+[Tautan Screenshot Halaman Produk]
+<!-- Tautan Screenshot Halaman Produk -->
+<img width="1917" height="1078" alt="Screenshot 2026-11-29 140649" src="https://github.com/user-attachments/assets/1c25ed90-3275-4e6f-ab0d-557f1588b96d" />
+
+[Tautan Screenshot Halaman Artikel]
+<!-- Tautan Screenshot Halaman Artikel -->
+<img width="1917" height="1078" alt="Screenshot 2026-11-29 140608" src="https://github.com/user-attachments/assets/d50dbb3e-dff7-4a69-9575-c0c214527a57" />
+
 
 
 ### 4. Pengujian Routing & Halaman 404 (Latihan 3)
